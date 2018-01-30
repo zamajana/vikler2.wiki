@@ -15,3 +15,7 @@ On services page, each div is under another div with class "row", which makes th
 			<div class="row">
 Other styles are pretty much the same.. but they are under different name in style.css - #services .item-block
 
+***
+
+**Question:** What line in style.css makes the icons to be align left from the text on services page (they are aligned on top on index page)?
+
