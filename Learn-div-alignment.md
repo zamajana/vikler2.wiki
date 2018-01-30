@@ -1,0 +1,1 @@
+Pay attention how divs are aligned in horizontal or vertical order.
